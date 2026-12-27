@@ -4,7 +4,7 @@
 
 Un platform per Android, ancora in lavorazione: livelli di prova, grafica e musica non definitive.
 
-## [Scarica l'app](https://github.com/gabrielbutoeru/tinfoil-tim/releases/latest/download/TinfoilTim.apk)
+## [Scarica l'app](https://github.com/gabrielbutoeru/tinfoil-tim/raw/main/TinfoilTim.apk)
 
 1. Apri il link dal telefono (circa 140 MB, meglio con il Wi-Fi).
 2. Apri il file scaricato. Se Android lo chiede, permetti al browser di installare app.
